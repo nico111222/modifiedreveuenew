@@ -1,0 +1,27 @@
+# Ignorar carpeta de base de datos
+bd/
+
+# Ignorar entorno virtual
+env/
+venv/
+.env/
+
+# Ignorar archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.python_version
+
+# Ignorar archivos de configuraciones de IDE
+.idea/
+.vscode/
+
+# Ignorar archivos de configuración de sistemas operativos
+Thumbs.db  # Para Windows
+
+# Ignorar archivos de logs
+*.log
+
+conn.py
+test_connection.py
